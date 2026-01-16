@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>Matte-träning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Liv i högra hörnet -->
+  <div id="lives" style="position:absolute; top:20px; right:20px; font-size:30px;">
+    ❤️ ❤️ ❤️
+  </div>
+
+  <h1>🧮 Matte-träning</h1>
+
+  <!-- Knappar för att välja räknesätt -->
+  <div class="buttons">
+    <button onclick="setMode('+')">Addition</button>
+    <button onclick="setMode('-')">Subtraktion</button>
+    <button onclick="setMode('*')">Multiplikation</button>
+    <button onclick="setMode('/')">Division</button>
+  </div>
+
+  <!-- Frågor och svar -->
+  <h2 id="question">Välj ett räknesätt</h2>
+
+  <input type="number" id="answer" placeholder="Ditt svar" style="display:none;">
+  <button id="submitBtn" onclick="checkAnswer()" style="display:none;">Svara</button>
+
+  <p id="result"></p>
+
+  <!-- Scriptet -->
+  <script src="script.js"></script>
+</body>
+</html>
